@@ -1,0 +1,52 @@
+Welcome to the vim-plug wiki! The following setting works on Windows 10
+
+    " Let plug.vim handle the packages {{{
+    call plug#begin('C:/Vim/plugged')
+    Plug 'MarcWeber/vim-addon-async'
+    Plug 'MarcWeber/vim-addon-mw-utils'
+    Plug 'Shougo/neomru.vim'
+    Plug 'Shougo/unite.vim'
+    Plug 'Shougo/vimproc.vim'
+    Plug 'altercation/vim-colors-solarized'
+    Plug 'dkprice/vim-easygrep'
+    Plug 'llinfeng/FeralToggleCommentify.vim'
+    Plug 'llinfeng/vim-airline'
+    Plug 'gerw/vim-latex-suite'
+    Plug 'llinfeng/vim-snipmate'
+    Plug 'llinfeng/linediff.vim'
+    Plug 'llinfeng/dwm.vim'
+    Plug 'scrooloose/nerdtree'
+    Plug 'sjl/gundo.vim'
+    Plug 'terryma/vim-multiple-cursors'
+    Plug 'tomtom/tlib_vim'
+    Plug 'tpope/vim-surround'
+    Plug 'tpope/vim-repeat'
+    Plug 'tpope/vim-abolish'
+    Plug 'kien/tabman.vim'
+    Plug 'vim-scripts/Align'
+    Plug 'vim-scripts/listmaps.vim'
+    Plug 'vim-scripts/matlab_run.vim'
+    Plug 'vim-voom/VOoM'
+    Plug 'vimwiki/vimwiki'
+    Plug 'xolox/vim-misc'
+    Plug 'xolox/vim-reload'
+    Plug 'xolox/vim-shell'
+    Plug 'scrooloose/syntastic'
+    Plug 'finbarrocallaghan/highlights.vim'
+    Plug 'kshenoy/vim-signature'
+    Plug 'vim-scripts/restore_view.vim'
+    Plug 'vim-scripts/shuffle.vim'
+    Plug 'twe4ked/vim-colorscheme-switcher'
+    Plug 'nathanaelkane/vim-indent-guides'
+    Plug 'klen/python-mode'
+    Plug 'plasticboy/vim-markdown'
+    Plug 'godlygeek/tabular'
+    Plug 'danielmiessler/VimBlog'
+    Plug 'llinfeng/LanguageTool'
+    Plug 'ntpeters/vim-better-whitespace'
+    Plug 'llinfeng/vim-latex-suite'
+    " Add plugins to &runtimepath
+    call plug#end()
+    " }}}
+
+Just put the `plug.vim` into the `c:\vim\vimfiles\autoload\`, then the plugin will stuff the `plugged` folder with all the packages. A known issue with this resort is: the downloaded plugins come in form of repos, which does not sync well with the master Vim branch, if one is backing up their Vim distribution on Github.
